@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary generated data (keep final datasets and metadata only)
+Data/**/tmp/
+*.log
+
+# Model checkpoints (too large for GitHub)
+checkpoints/
+*.bin
+*.safetensors
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
