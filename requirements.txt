@@ -1,0 +1,12 @@
+pandas
+numpy
+requests
+openai
+transformers
+datasets
+evaluate
+accelerate
+torch
+peft
+scikit-learn
+matplotlib
